@@ -1,8 +1,3 @@
----
-title: Experience
-date: 2022-08-22 00:00:01
----
-
 ## Experience
 
 - **Quantitative Research Assistant @ [University of Waterloo, GENESIS Lab](https://uwaterloo.ca/news/media/waterloo-receives-1-million-usd-pledge-interop-labs)**
